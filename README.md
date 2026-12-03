@@ -1,87 +1,131 @@
-# AirFirmware - Firmware Download Tool for Earphones
+# Airoha-Firmware
 
-## Description
-AirFirmware is a Python script that facilitates easy downloading and verification of firmware files for Earphones. The script automates the download process, calculates SHA-256 checksums, and compares them with expected values to ensure the integrity of the firmware.
+Airoha-Firmware 是一个面向络达（Airoha）方案 TWS 真无线耳机及头戴式耳机的固件归档库与 Python 工具集。项目按芯片型号归档经过校验的固件文件，支持自动拉取 FOTA 固件、计算与比对 SHA-256 校验和，并通过 GitHub Actions 定期同步上游固件更新。
 
-## Features
-- Downloading firmware files for various versions; versions already in `Firmware-backup` are copied locally instead of downloaded again
-- Automatic calculation of SHA-256 checksums
-- Optional download of a filesystem image when the FOTA folder contains one, checking for every discovered version on the server. Both `FileSystemPackage.bin` and `FileSystemImage.bin` naming are supported (e.g. `S30_cc pro_AB1562A_V130.6.30.191_FileSystemImage.bin`)
-- Support for platform models with a `platform` field: they use one combined `<version>_fota.bin` package and a `fota` checksum instead of `left`, `right`, and `filesystem`
-- Automatic changelog retrieval from `<codename>/<chipset>/update_info`, saved as `changelogs.txt` inside each backed-up firmware folder, refreshed whenever a build is requested again, and displayed when available
-- Local mirror of `fota` and `update_info` metadata under `FOTA-cache/`, refreshed when changed and reused automatically if the official server is unavailable; the layout can be served directly as a web root
-- Optional automatic discovery of new FOTA versions: backups and `checksums.json` are updated when the server publishes a version that is not yet recorded
-- Comparing calculated checksums with those of 100% functional firmware files
-- Colorful and user-friendly console interface
-- Support for multiple firmware versions
-- Includes a `Firmware-backup` folder with pre-downloaded firmware bin files
-- Each firmware version in the `Firmware-backup` folder is accompanied by a checksum file for safety and integrity verification.
+## 功能特性
 
-## Demo
-Check out this video to see how the script works:
+- **固件自动下载与本地复用**：支持多版本固件下载；若目标版本已存在于 `firmware/fota/` 本地归档中，将直接复制到 `downloads/` 目录，避免重复下载。
+- **自动校验与完整性验证**：自动计算下载文件的 SHA-256 校验和，并与已验证的可用固件基准（`data/checksums.json` 及各版本目录下的 `checksums.txt`）进行比对。
+- **文件系统镜像支持**：遍历服务端发现的每个固件版本时，自动检测并按需下载文件系统镜像，同时兼容 `FileSystemPackage.bin` 和 `FileSystemImage.bin` 两种命名格式（例如 `S30_cc pro_AB1562A_V130.6.30.191_FileSystemImage.bin`）。
+- **多形态固件包兼容**：支持带 `platform` 字段的平台机型（如 AB157x 平台），此类机型采用单个合并包 `<version>_fota.bin` 及 `fota` 校验字段，而非拆分的 `left`、`right` 与 `filesystem`。
+- **更新日志自动抓取**：自动从 `<codename>/<chipset>/update_info` 获取更新日志，在各备份版本目录中保存为 `changelogs.txt`；再次请求对应构建版本时会自动刷新并展示可用日志。
+- **FOTA 元数据本地缓存与镜像**：在 `data/fota-cache/` 中保存 `fota` 和 `update_info` 原始元数据；内容变更时自动更新，官方服务器不可达时自动回退使用本地缓存。该目录结构可直接作为 Web 根目录用于自建镜像服务。
+- **新版本自动发现与归档**：默认开启自动发现；当服务端发布未记录的新版本时，自动下载备份并更新 `data/checksums.json`（支持通过 `--sync-all` 实现无人值守全量同步）。
+- **预置离线固件库与友好终端界面**：内置按芯片型号分类的 `firmware/fota/` 预下载固件与非 FOTA 第三方固件归档 `firmware/other-vendors/`，并提供带色彩提示与进度条的控制台交互体验。
 
-![Demo Video](https://github.com/user-attachments/assets/406b75e9-5357-4104-9691-794eccb56691)
+## 演示
 
-## Requirements
+![Demo](static/Demo.gif)
+
+## 环境要求与安装
+
+### 环境要求
+
 - Python 3.x
-- Libraries:
-  - requests
-  - tqdm
-  - colorama
+- 依赖库（见 `requirements.txt`）：
+  - `requests`
+  - `tqdm`
+  - `colorama`
 
-## Installation
-1. Clone this repository:
+### 安装步骤
+
+1. 克隆本仓库：
+   ```bash
+   git clone https://github.com/3899/Airoha-Firmware.git
    ```
-   git clone https://github.com/Gostrdr1337/AirFirmwareDL.git
+2. 进入项目目录：
+   ```bash
+   cd Airoha-Firmware
    ```
-2. Navigate to the project directory:
-   ```
-   cd AirFirmwareDL
-   ```
-3. Install the required libraries:
-   ```
+3. 安装依赖库：
+   ```bash
    pip install -r requirements.txt
    ```
 
-## Usage
-1. Run the script:
-   ```
-   python AirFirmwareDownloader.py
-   ```
-   Automatic discovery is enabled by default. Pass `--no-discover` (or `-n`) to skip backing up newly discovered versions and updating `checksums.json`; use `--discover` to enable it explicitly.
-2. Select an earphone model from the grouped AirPods, AirPods Pro, AirPods Max, and Miscellaneous sections. Miscellaneous entries show their codename and chipset when no `name` is defined. The script checks the available firmware versions from `http://twsfota.198509.xyz/tws_fota_bin/<codename>/<chipset>/fota` and changelogs from `http://twsfota.198509.xyz/tws_fota_bin/<codename>/<chipset>/update_info` (`headset_fota_bin` is used for headset models). Platform models include their platform in the path (`http://twsfota.198509.xyz/tws_fota_bin/<platform>/<codename>/<chipset>/...`). Raw copies of both metadata files are saved under `FOTA-cache/` and used automatically if the server cannot be reached. Any versions not yet in `checksums.json` are downloaded into `Firmware-backup`, checksummed, recorded, and given a `changelogs.txt` file in their backup folder automatically.
-3. Enter the full firmware version you want to download (e.g., `V310.6.505.153`). Press Enter to list all versions reported by the FOTA server. The final build number (e.g., `153`) or a FOTA source version string is also accepted. Older versions not listed by FOTA can be entered manually (full string or build number); they are backed up and added to `checksums.json` the same way.
-4. The script will download the `left`/`right` files, or the single `fota` file for platform models, and display the checksum verification results.
+## 使用指南
 
-### Firmware-Backup Folder
-- In addition to the automated download feature, this repository includes a `Firmware-backup` folder that contains pre-downloaded `.bin` firmware files.
-- Each firmware file is accompanied by a corresponding checksum file (`checksums.txt`) that contains the expected SHA-256 hash for the firmware.
-- To ensure the firmware file’s integrity, you can verify the downloaded firmware’s checksum by using an online SHA-256 checker or any other checksum tool you prefer.
+### 运行脚本与命令行参数
 
-**To verify the checksum:**
-1. Open an online SHA-256 checksum tool such as [this one](https://emn178.github.io/online-tools/sha256_checksum.html), or use another checksum tool of your choice (e.g., `shasum` on macOS, `sha256sum` on Linux, or any other tool that supports SHA-256).
-2. Upload or run the tool on the downloaded firmware `.bin` file.
-3. Open the `checksums.txt` file located in the `Firmware-backup` folder.
-4. Copy the checksum value from the `checksums.txt` file.
-5. Compare the calculated checksum with the one provided in the `checksums.txt` file. If they match, the firmware file is safe to use.
+运行主程序启动交互式下载：
 
-## Project Structure
-- `AirFirmwareDownloader.py`: Main script
-- `checksums.json`: File containing expected checksums keyed by model codename (e.g., `S523_cc pro`) and full firmware version string (e.g., `V310.6.505.153`); entries may include `left`/`right` checksums, a `filesystem` checksum for an available `FileSystemPackage.bin`, or a single `fota` checksum for platform models
-- `Firmware-backup/`: Folder containing pre-downloaded firmware `.bin` files, checksums (`checksums.txt`), and changelogs (`changelogs.txt`), organized as `<codename>/<model>/<version>` (e.g., `S523/cc pro/V31.6.523.5`)
-- `FOTA-cache/`: Raw `fota` and `update_info` copies mirroring server paths (e.g., `tws_fota_bin/S523/AB1563E/fota`), usable to self-host those endpoints
-- `README.md`: Description file
-- `requirements.txt`: List of required libraries
+```bash
+python airoha_fw.py
+```
 
-## Notes
-- Ensure you have a stable internet connection when downloading files.
-- The script creates separate directories for each downloaded firmware version.
-- Platform models download files such as `http://twsfota.198509.xyz/tws_fota_bin/AB157x/S705/AB1571AM/V310.1.705.59_fota/V310.1.705.59_fota.bin`.
-- Serving `FOTA-cache/` as a web root exposes the same `/tws_fota_bin/...` and `/headset_fota_bin/...` metadata paths used by the script.
-- For added safety, always verify the checksum of your firmware files using a checksum tool and compare it with the checksum listed in `checksums.txt`.
+常用命令行选项：
 
-## License
-This project is available under the MIT License. See the `LICENSE` file for details.
+| 参数 | 说明 |
+| :--- | :--- |
+| `--discover` | 显式开启新版本自动备份与 `data/checksums.json` 更新（默认开启） |
+| `--no-discover` / `-n` | 跳过自动备份新发现版本及校验文件更新 |
+| `--sync-all` | 非交互式检查所有受支持机型并同步上游新发布的固件版本（由 `.github/workflows/sync-firmware.yml` 每周定时调用） |
 
-## Contact
-For questions or issues, please create a new issue in this repository.
+### 交互式操作流程
+
+1. **选择耳机型号**：脚本按 **AirPods**、**AirPods Pro**、**AirPods Max** 和 **Miscellaneous**（杂项）分组展示支持列表；未定义 `name` 的杂项条目将直接显示其代号（codename）与芯片型号（chipset）。
+2. **获取版本与元数据**：脚本会从以下地址查询可用固件版本与更新日志：
+   - TWS 固件列表：`http://twsfota.198509.xyz/tws_fota_bin/<codename>/<chipset>/fota`
+   - TWS 更新日志：`http://twsfota.198509.xyz/tws_fota_bin/<codename>/<chipset>/update_info`
+   - 头戴式耳机（headset）机型将路径中的 `tws_fota_bin` 替换为 `headset_fota_bin`
+   - 带 `platform` 字段的平台机型会在路径中包含平台名：`http://twsfota.198509.xyz/tws_fota_bin/<platform>/<codename>/<chipset>/...`
+   - 两个原始元数据文件都会保存在 `data/fota-cache/` 下，并在服务器无法访问时自动启用本地缓存；未记录在 `data/checksums.json` 中的版本会自动下载到 `firmware/fota/`、生成校验和并写入 `changelogs.txt`。
+3. **输入目标版本号**：输入完整固件版本号（例如 `V310.6.505.153`），或直接按 `Enter` 列出 FOTA 服务端返回的全部版本。同时也支持仅输入末尾构建号（如 `153`）或 FOTA 源版本字符串；对于已从 FOTA 列表下架的旧版本，也可手动输入完整版本号或构建号，脚本同样会按标准流程归档并写入 `data/checksums.json`。
+4. **下载与校验输出**：脚本会将左/右耳固件包（或平台机型的单个 `fota` 固件包）下载或复制到 `downloads/<version>/` 目录，并在终端输出 SHA-256 校验结果。
+
+## 固件归档与校验说明
+
+### 归档目录说明
+
+- `firmware/fota/`：存放已预下载的受支持 FOTA 机型 `.bin` 固件文件、对应校验文件（`checksums.txt`）及更新日志（`changelogs.txt`）。
+- `firmware/other-vendors/`：存放非 FOTA 第三方厂商（如非 Tiger 方案的 ACL、HR 等）的离线 `.bin` 固件归档及 `checksums.txt`。
+
+### 手动校验固件步骤
+
+每个归档版本目录内均附带包含预期 SHA-256 哈希值的 `checksums.txt`，刷机前建议再次核对文件完整性：
+
+1. 打开任意 SHA-256 校验工具，例如在线工具 [SHA256 Checksum](https://emn178.github.io/online-tools/sha256_checksum.html)，或使用系统命令（macOS 下使用 `shasum -a 256`，Linux 下使用 `sha256sum`，Windows 下可使用 `Get-FileHash` 或 `certutil -hashfile <文件> SHA256`）。
+2. 对下载的 `.bin` 固件文件计算 SHA-256 哈希值。
+3. 打开对应版本目录中的 `checksums.txt` 文件并复制预期哈希值。
+4. 比对计算结果与 `checksums.txt` 中的记录是否完全一致；一致则说明固件文件完整可用。
+
+## 目录结构
+
+```text
+Airoha-Firmware/
+├── .github/
+│   └── workflows/
+│       └── sync-firmware.yml    # 每周一自动运行 --sync-all 同步上游固件并提交更新
+├── data/
+│   ├── checksums.json           # 按机型代号（如 S523_cc pro）和版本号记录的 SHA-256 校验基准
+│   └── fota-cache/              # 与服务端路径一致的 fota / update_info 原始元数据镜像
+├── firmware/
+│   ├── fota/                    # FOTA 固件备份，按 <chipset>/<codename>_<model>/<version> 组织
+│   └── other-vendors/           # 非 FOTA 第三方厂商离线固件，按 <chipset>/<vendor>/<version> 组织
+├── downloads/                   # 运行脚本下载或拷贝固件时的本地输出目录（已加入 .gitignore）
+├── static/                      # 文档演示动图等静态资源
+├── airoha_fw.py                 # 主程序脚本
+├── requirements.txt             # Python 依赖清单
+├── LICENSE                      # MIT 开源协议
+└── README.md                    # 项目说明文档
+```
+
+各核心数据目录说明：
+- `data/checksums.json`：按机型代号（如 `S523_cc pro`）和完整版本号（如 `V310.6.505.153`）索引，包含 `left`/`right` 校验和、可选 `filesystem`（对应 `FileSystemPackage.bin`）校验和，或平台机型的单一 `fota` 校验和。
+- `data/fota-cache/`：镜像服务端目录结构（例如 `tws_fota_bin/S523/AB1563E/fota`），直接将其作为 Web 服务器根目录即可对外提供 `/tws_fota_bin/...` 与 `/headset_fota_bin/...` 接口。
+- `firmware/fota/`：目录层级示例为 `AB1563E/S523_cc pro/V31.6.523.5`。
+
+## 注意事项
+
+- 从官方 FOTA 源拉取固件时，请确保网络连接稳定。
+- 每次下载或提取的固件都会在 `downloads/` 下按版本号单独建立子目录存放。
+- 平台机型的固件下载地址格式示例：`http://twsfota.198509.xyz/tws_fota_bin/AB157x/S705/AB1571AM/V310.1.705.59_fota/V310.1.705.59_fota.bin`。
+- 出于刷机安全考虑，刷写前务必核对固件的 SHA-256 校验和与 `checksums.txt` 是否一致。
+
+## 致谢
+
+本项目 Fork 自 [rcky844/AirFirmwareDL](https://github.com/rcky844/AirFirmwareDL)，原始项目由 [Gostrdr1337/AirFirmwareDL](https://github.com/Gostrdr1337/AirFirmwareDL) 创建。
+
+## 开源协议与反馈
+
+- 本项目基于 **MIT License** 开源，详情请参阅 [LICENSE](LICENSE) 文件。
+- 如有问题或建议，欢迎在本仓库提交 [Issue](https://github.com/3899/Airoha-Firmware/issues)。

@@ -1,0 +1,4 @@
+temp/
+downloads/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,85 @@
+name: Firmware Sync
+
+on:
+  schedule:
+    # Run every Monday at 02:00 UTC (10:00 CST)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-firmware
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+
+      - name: Sync firmware from upstream FOTA
+        run: python airoha_fw.py --sync-all
+
+      - name: Check for new firmware and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          CHANGED_FW=$(git status --porcelain --untracked-files=all -- firmware/ data/checksums.json)
+
+          if [ -z "$CHANGED_FW" ]; then
+            echo "No new firmware detected. Skipping commit silently."
+            echo "### Weekly Firmware Sync" >> "$GITHUB_STEP_SUMMARY"
+            echo "No new firmware detected. Skipped commit." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          echo "Detected firmware updates:"
+          echo "$CHANGED_FW"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add firmware/ data/
+
+          NEW_BINS=$(git diff --cached --name-only --diff-filter=A -- firmware/ | grep '\.bin$' || true)
+          BIN_COUNT=$(printf '%s\n' "$NEW_BINS" | sed '/^$/d' | wc -l)
+
+          {
+            echo "chore(firmware): sync new FOTA firmware (${BIN_COUNT} new bin files)"
+            echo ""
+            if [ -n "$NEW_BINS" ]; then
+              echo "Added binaries:"
+              printf '%s\n' "$NEW_BINS" | sed 's/^/- /'
+            else
+              echo "Updated firmware metadata/checksums."
+            fi
+          } > /tmp/commit_msg.txt
+
+          git commit -F /tmp/commit_msg.txt
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+          {
+            echo "### Weekly Firmware Sync"
+            echo "Synced and pushed updates (${BIN_COUNT} new \`.bin\` files)."
+            echo ""
+            echo '```text'
+            echo "$CHANGED_FW"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

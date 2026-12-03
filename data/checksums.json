@@ -1,0 +1,435 @@
+{
+    "S865_cc ultimate": {
+        "V310.1.865.10": {
+            "fota": "47e72be03d235be7607bf3ec632df9a8120a7c6a1815623709a33dbfcad44615"
+        }
+    },
+    "S82_cc pro": {
+        "V31.6.82.6": {
+            "left": "6cdb1194d84a65506bf761dbd84d63b17ecbdcdc2a49c2907b41fa7b4f6cc89e",
+            "right": "a636342973f6fe91b7882fe61eca985972386e1cd2226c80410d0b56a22cbdeb"
+        }
+    },
+    "S705_cc ultimate": {
+        "V310.1.705.20": {
+            "fota": "ace35da160b77d1f4a55718e6c00de983ff57f8dce0f0cceb8438419d72af29c"
+        },
+        "V310.1.705.31": {
+            "fota": "e41cd9d1166d64da44152153acb99dc9fdc61fc429609e7193262b4d8ffff9c3"
+        },
+        "V310.1.705.32": {
+            "fota": "d2da6e06824991dfe78c45c762950e498a4cf3664c66c814cf455e77dc7e7eb6"
+        },
+        "V310.1.705.35": {
+            "fota": "17068faf25f8f80ac3e4e99f3d0f8ae8169bd10846716c0857e07a17fed49d66"
+        },
+        "V310.1.705.39": {
+            "fota": "f612c685b4289ace77d7086992b2b75b1ea0d94fa4387066ee75011a85b50a9e"
+        },
+        "V310.1.705.51": {
+            "fota": "249e80041bd33c42cc9af36754ecaa2986ed87b1e93966356ce71e7a5bebee0e"
+        },
+        "V310.1.705.59": {
+            "fota": "0fcdac7dcb2796e792811268cc6e22719f26db4f516f4b474ae1f727161d30d9"
+        }
+    },
+    "S523_cc pro": {
+        "V31.6.523.5": {
+            "left": "703372d00d61eeeed807273367984ea5861b92044898377cbaeefc4daed97f48",
+            "right": "26d7e56941768ed77207bd1c7f54f225aba3fd8a147108fc838a13f2d16ce3c5"
+        }
+    },
+    "S505_cc ultra": {
+        "V310.6.505.133": {
+            "left": "bef44919a4be5f48d7b47471ba8721744fa9e432d908fd6ddb486bb7b727b7e1",
+            "right": "58f10a319ffd2ae18a064698f462b74c5eb885015278f75c4093bce2e73f3d02"
+        },
+        "V310.6.505.135": {
+            "left": "1426357e22b49c9767bc8361cd34bd328bfa229ed668f2333422e7ed5d4ea62d",
+            "right": "a28883c58ffbe739087e43267849bef42c4c7f11ea17e56f0c1badf128cc6a6e"
+        },
+        "V310.6.505.152": {
+            "left": "07cd588e073fcf3e97ef4f7f1fa045b237c6fc828118fc49f3fc6d67fbd4cb8e",
+            "right": "690732980cc30201d041c738187986b0a55408fbd822621c5ed35b667a67c695"
+        },
+        "V310.6.505.153": {
+            "left": "0210e4ad47a913e187178d3d13f1b137a22201cf02ee880ce0f269c8c7eae748",
+            "right": "ec7d0057f093958df0792d30f2c88c5adb987badc0c54981c85c4f11e4feec6a"
+        },
+        "V310.6.505.157": {
+            "left": "afd880bb8aa0b6f58560d3df251338cac38bda850aaaa94c51820d738cf31dce",
+            "right": "e04b5c63950c857669f97de73425139d17c56a604fa2ddbedd90865c66037ccd"
+        },
+        "V310.6.505.161": {
+            "left": "348f8ec1fbd9c30d36fd89188db4752748a0791dc1b3d2ab23f99563a7eb560e",
+            "right": "ea5416fbec0d08cef61150bff452004dc520a2e876984861c4838500db02cade"
+        },
+        "V310.6.505.165": {
+            "left": "4f219e89dfb53aa1ebcf654be3e2354964fc945b3c7f03ba2b95ab7751c8385f",
+            "right": "ddc560926235177fd0d2189d6beb58ee2953bacdb55d14876b351f364243b182"
+        },
+        "V310.6.505.185": {
+            "left": "008c5d8dcbba701c8498bc76c99bf6852a6de7de0e601c24ac5f4f2486909f9f",
+            "right": "4746a2b7ccf97b8dcb7e869f0dc2fa494e52d05b8cc0647dbcc41a2e4691a63a"
+        },
+        "V310.6.505.190": {
+            "left": "29f19131bf9baf803de8a8661831d945c207b15b674cc89a7595ef2bb05ae029",
+            "right": "4cd622986c433af0de0bc2356431a9a92a32bffe13a95f36a41575272479db89"
+        }
+    },
+    "S52_cc pro": {
+        "V130.6.52.120": {
+            "left": "0034503860d47921c911c1d68640e733f573e5e957a9be4ab06f985970a2a68e",
+            "right": "128b550505934ab71ea68227fe222441bd60c3c3103c550a04d771527e5ce161",
+            "filesystem": "6fd07497d98eddeb085d1003996727090f2505183bd3ce4c6ed3f9acb65b1026"
+        },
+        "V130.6.52.125": {
+            "left": "f287e0cb7dae0a77ec1ec64ceaa7f7a282e9cf22ef3910324a63d7c22e1b0d1e",
+            "right": "2a03113d21329dcf27d76ad87a9184eed582211b8d00bd4df1001d24e5310ef7",
+            "filesystem": "6fd07497d98eddeb085d1003996727090f2505183bd3ce4c6ed3f9acb65b1026"
+        },
+        "V130.6.52.127": {
+            "left": "da65decce72c5c77f895e35f11e56c50224e04cc46e7c1525ca8221f9f09a778",
+            "right": "e58ae2e8c3ddc7329813fd12711e6f1266dc51041fd499d2474c9a95c283788a",
+            "filesystem": "6fd07497d98eddeb085d1003996727090f2505183bd3ce4c6ed3f9acb65b1026"
+        },
+        "V130.6.52.128": {
+            "left": "364ef3508085d0292056d2f22db20983f236751a17ffc66ed9ddee548e761290",
+            "right": "ec0ead63d6501841d88741cd192458af1fce9ce6fbb6816b0b4176729b9db248",
+            "filesystem": "6fd07497d98eddeb085d1003996727090f2505183bd3ce4c6ed3f9acb65b1026"
+        }
+    },
+    "S305_cc ultra": {
+        "V31.2.305.130": {
+            "left": "4ad551506f2d2e3a92761577e67e17afcaddedeef34139b06b6ffaf5d1a2fd81",
+            "right": "6dcec6a93f0dab1a4281e9fbf803200ab4e0dcf5f62b1d99963f180cb9d208b4"
+        },
+        "V31.3.305.127": {
+            "left": "5e7ecf119ac155d81bc276987b09e2e7b94c75fc51d7c6b5186bf8d6f870431f",
+            "right": "31c2bac347195520e757ebe9d262498cd5b83a6b96fceb09f8e585ab329acc6b"
+        },
+        "V31.4.305.153": {
+            "left": "f204508a1742e67d6c21caeca55fbc6e20603bd7d1e3bc2de6d890f3460ec3cb",
+            "right": "06d0f7d30a39d41c5711019e69f339fbd3b7cc647cb1d4eb572d26832c5e05c4"
+        },
+        "V31.6.305.159": {
+            "left": "4b31436d55cea0fa8b91b4a1c83d44fe194640105690d79e1a830cd42e9a8e46",
+            "right": "5a386c14b25fb8fe648d4c2362a07764260eae9719299587d46afea7535f310a"
+        },
+        "V31.6.305.162": {
+            "left": "4781193dd399278df583d220c5804e5985961370425eed3d339c5c613ba4546f",
+            "right": "7cdeff75c420316646c67fe9fad6f5f3e365a1791a55241e351924f411d78bda"
+        }
+    },
+    "S32_cc pro": {
+        "V130.4.32.111": {
+            "left": "71c6d00d70c62baa22185d35e31efbd9302535f164bf3a3d27fbdb2196862a69",
+            "right": "e3ee46e47f4b080d4c16e347781ef3791fbcc2207cbc6662fe44e63d63462c7f",
+            "filesystem": "acb908237c21fb198d04aaee4403874926037fb76e9ab0cdbe6533c73d4128cf"
+        }
+    },
+    "S30_cc pro": {
+        "V130.1.1.153": {
+            "left": "8f38da489b4c910bb22b0f4f175d17bda517210a3cc173263f943e5ec9dc3899",
+            "right": "d09e951669e44e28a6ce4c24a5517848d5ddf47656a28d6cf3842d2eb4b096d1",
+            "filesystem": "0b5410178954d80a32abb74de72fdca3c27d1fb1e893de65e2fb1694c510a5d3"
+        },
+        "V130.1.1.156": {
+            "filesystem": "16001d5b9b420a00a692c6210cd13263328600a8b2778621e5032d6f3be93d7d",
+            "left": "7bc8dd6179ebb21e5043c009a7cc9fe11810db40c5f18742c2331c67583bfca3",
+            "right": "7c8e9b2f15fd67781426de4c99ce261d2eea450aa6a1b7b91ccd690569ecacba"
+        },
+        "V130.1.1.162": {
+            "left": "9bb02de38272a75c6ae7af0f673cfe2da7aa4755ecd662ff5093d0b735f93c89",
+            "right": "9886bed1bd04a5b95ee22aa07ae04fc1f3843046e749b2d261b90b359995f44c",
+            "filesystem": "16001d5b9b420a00a692c6210cd13263328600a8b2778621e5032d6f3be93d7d"
+        },
+        "V130.3.30.161": {
+            "filesystem": "16001d5b9b420a00a692c6210cd13263328600a8b2778621e5032d6f3be93d7d",
+            "left": "bb2c7b6682e35a91cd84c333217272615f99d74fa9ecc73a2da8f2ec505f6337",
+            "right": "e4388cf46772d88c23ce78fa387450fcd9528ecca78a2f38a1c1763f7e407871"
+        },
+        "V130.3.30.165": {
+            "filesystem": "16001d5b9b420a00a692c6210cd13263328600a8b2778621e5032d6f3be93d7d",
+            "left": "a08e4768a4bcbe4a6b9440ce36c9efbba1177a7108527809732852f7af14cc92",
+            "right": "f09a7c55e304f7092f49bd26d194f86a270886ce93037d7d213f2451f617a9f6"
+        },
+        "V130.3.30.166": {
+            "filesystem": "ec0df4efc1a6327ae839be4e032c0eb01efe5a6129d96d00f98f39995b8a25a7",
+            "left": "50d30e727dddc4c8aaf4955acb56395c53f9b6af0710913257b8d09ea414446e",
+            "right": "77bc386e60c45cb6cb1b5565258f5db6435163c73dc7ebe23b3f3dd5ae1ac49e"
+        },
+        "V130.3.30.184": {
+            "filesystem": "79725e789c3dfd8c3b1aacd6cf2be3cf863b0ada47e3c670ca427a56f5e1cfe0",
+            "left": "422fbd76441bcbdbb5be8e7f5ede4de790a7d6732562cb464cad78c03cf3e163",
+            "right": "206da8b686f29d1f987f7da194b74692e53f36238ac2c84cbe3d41b4c5295463"
+        },
+        "V130.6.30.191": {
+            "left": "64b6fccff45b2f612243a4d8c7c4addd142f247389dc9fa259a10e2aa9c09e7a",
+            "right": "4991fd81e9b4e88658c64d0e2124d998e33705aa6491808ba545396ea14bc910",
+            "filesystem": "26190515dfa56948787c6f018e1dd252743fc34bc39eb5c02278ef0b4b26d640"
+        }
+    },
+    "S605_cc ultimate": {
+        "V310.1.605.27": {
+            "fota": "a7f2fe024271b0df3f1f760646da9ad94a3ea207690155368405ba96432dc0d8"
+        }
+    },
+    "S62_cc pro": {
+        "V31.6.62.8": {
+            "left": "3ba7748e77c13c7590c712bf7f40590681d6917d983472db33766a32f5f1f5e4",
+            "right": "91f50e67bd5c0d933f73f04ba464e5827cf80bcf2425fd9003207e5f9710a664"
+        },
+        "V31.6.62.10": {
+            "left": "5e3a88a95110ca98a813e7a13d61f0cc358212e834360f5bd44d13a8ce06accd",
+            "right": "fe1710819c93269c7da97d198457d90f92766d06056570347bd0cc134a06e706"
+        },
+        "V31.6.62.15": {
+            "left": "4ff7b48a3d27145f97b9ebe4f9742873ea7a8b4e2c624ca2959a83c714d0ac5f",
+            "right": "ccad07295af0565ed2ab19c919ed15b54f6f270efe5369fbece096fa13209832"
+        }
+    },
+    "S65_cc ultra": {
+        "V31.6.65.6": {
+            "left": "639d8b5fe8c59176fcecbe73bd0dd7b1cb966bcc8332a1455be2bf4e0e934b0c",
+            "right": "eb0ead42ecc389336d8b05e5ff9fb617942b5ea5d684b2aee3f5dbed79700196"
+        }
+    },
+    "S400_cc pro": {
+        "V130.6.400.118": {
+            "left": "d400a5f92045c8f3d48e0c1e653327131b7de130bd58143771dcf9e0826c9c0b",
+            "right": "dd6564d47f8e3e869584a1a50d105ed272e6de592ff31167ef6250ec2e85353a"
+        },
+        "V130.6.400.120": {
+            "left": "d457068cf4d00110db13884098080d79c7ec241f862d13a8af8abdc49eb910ec",
+            "right": "1758b9c37f15a5d871750dbee3ab3139d5aa0c103d9bcda18c6620975e1896e2"
+        },
+        "V130.6.400.121": {
+            "left": "0c9ba2f337fc04fcf080fa3084da6d05383d63a2743a685a6db9ea5cef4ef902",
+            "right": "bb4342a31a8426baaa115dacf2b899094e8652e369fe2b80cb27469589bfb012"
+        }
+    },
+    "S45_cc ultra": {
+        "V31.3.45.110": {
+            "left": "3a5413466c675f4191609000e0000ad1749021011fd1e6bd60c9943361d123e4",
+            "right": "c6d8f89b25d9cab2899a563a68cb6c3dc434968cd8619867853a55813f4d23ad"
+        },
+        "V31.6.45.144": {
+            "left": "4ea303f5c10572d2c3347a8e8f5488cb753fd40a411deafeff3513645d735c85",
+            "right": "9ac3ff19db8c52dfc1fbef5601fa60b760005774e077498f92b68ff855dcf5e0"
+        },
+        "V31.6.45.153": {
+            "left": "5795777a409e996bdf0ce6f9dfeaa4e844a35b924d6484084da5a2aef28b90c1",
+            "right": "b8989d3b27b5a4e05a3e874a4f12a13b57c89687d935aaa2ec4e54f5b96289e5"
+        }
+    },
+    "S40_cc pro": {
+        "V130.2.1.104": {
+            "filesystem": "82030f9393296e57ddec7ae8d8ff413ccfff19690cd26100af1ab450536ca4be",
+            "left": "ca9875fbe48f6b6a1ff0b5aa6dcedea91b4831b8f0e939f536f2ae2059bed8c8",
+            "right": "e80af3a57369f5f4928b5fa8ad758aad102dcf2f0ce5256ead0866369326587a"
+        },
+        "V130.2.1.111": {
+            "filesystem": "82030f9393296e57ddec7ae8d8ff413ccfff19690cd26100af1ab450536ca4be",
+            "left": "224666ce884e0e7c8817c939852e1d74c23823a99714ef1444be4dfc2525caa8",
+            "right": "df50e762f585b2a519ce790ab853ac6583012946c6647c4135a1f840475f50f2"
+        },
+        "V130.2.40.118": {
+            "left": "4b3ec83713d57d48ecd54e229145129879c81c3ea2e6febab5abbfd6281dc9da",
+            "right": "8d1c35c5b5cbfde96f6269a944acdbfa1f07ce9c06a4049f62c90278afc50c03",
+            "filesystem": "9877f9fb20acc33cd1bc6766384b23ad270fb204aaa2260fe933dc52c8b5a397"
+        }
+    },
+    "S235_cc ultra": {
+        "V31.6.235.38": {
+            "left": "d4dde405421f3f3fbe1b728f731881c30fd2a16c5ab6601f74aaa4b38168a9f5",
+            "right": "10cf2164a1e27dc7857b448b3a0386368a9cab2bf861fdd96e7922e64eebdac8"
+        },
+        "V31.6.235.125": {
+            "left": "8ef19bae62bdbe765b42b47d449ae2fd35c29873e157304be127bca2ec8dbc7f",
+            "right": "822082d5e4bc43ce7012fba40a3ee0b2f442513408bd0ae56c84d7b185a75cdf"
+        },
+        "V31.6.235.131": {
+            "left": "22cffe8b186f8f7b7160d75d834e96f48dfb1c298a988820bffdfcc058f9ade5",
+            "right": "9ba90b5be47a6f02cbf3d3ec49745fa80743de2da9d8d822b7d5b29fc802b9b5"
+        },
+        "V31.6.235.132": {
+            "left": "1c8fbf8c63aa3ffcdf670848c24fef934f7524d75165b462daac6bfcc686e533",
+            "right": "13b313e53c7ac65c7a7433408d3bdb3ab286c11089014a8ffcba24d6c073c5ca"
+        },
+        "V31.6.235.135": {
+            "left": "f1015b2867e5f5b5317433db7a58cf5e38f40f9f1bdd87e1e237dc9cf09d6c59",
+            "right": "b5f80b6476cabace0752b518a09a4d59c72dc47f67131e8e4b14d7f645e2fe76"
+        },
+        "V31.6.235.138": {
+            "left": "27cfe09e12fb7906c7f685b87d2c7067dae793a24df86f9bdef8f2093100a6b8",
+            "right": "450092cc6263f3e05affec7e1ca4b9eb833af91dda4992e4f3a50967363a1d00"
+        }
+    },
+    "S230_cc pro": {
+        "V130.6.230.133": {
+            "left": "84050cdc146cb6a213ace3c1a77623225cced9ceb8fb73b9861bf2f25966681f",
+            "right": "c9c57a511fe6e1172129ae786cdf63e8940fcf563b85ce1675b4f94980fc2d10"
+        },
+        "V130.6.230.136": {
+            "left": "658e360ac31c24d68b11fe7d57d7999560a409c165bbff2bd11146afc0cda918",
+            "right": "b615612c4e49e4b23d9a8741ebbda4539e8b82062d479c1a2687cc0e9f1f9100"
+        },
+        "V130.6.230.137": {
+            "left": "ac7adc9cce32f5d6935eff3bfc9ce6751313bc87999579c8031ba9253f64a6fc",
+            "right": "dbbba0a501be8af8647483059d27033c4939bd2916341abc92ac1e49d8ad3d4f"
+        }
+    },
+    "S25_cc pro": {
+        "V130.1.1.100": {
+            "left": "101e1c4d535f35230e6184b384dedf4b4690c56f52de79521285d86b615019eb",
+            "right": "2a3f72fb37d3f74a3a67fc6556dddbfdeabcb7781d3150ade04f2371a092298b",
+            "filesystem": "7f83b73b43b1373d2f88c64849119b2d611e24ce0aa5d4dbde0fe1a076f10414"
+        },
+        "V130.1.1.104": {
+            "filesystem": "7f83b73b43b1373d2f88c64849119b2d611e24ce0aa5d4dbde0fe1a076f10414",
+            "left": "fa5b89b85296b0fa9883a34a6030dba5e6640b7350d82f2d39c39f813fed899a",
+            "right": "c0402788bb4a4385ccedfcfc2a8c73b6ebc2cfd45355be2ef081343a2107641e"
+        },
+        "V130.1.1.108": {
+            "filesystem": "7f83b73b43b1373d2f88c64849119b2d611e24ce0aa5d4dbde0fe1a076f10414",
+            "left": "12e55de9f85d063faf7bd593d5312c012d6c388be2a0b7fb40b319e98004bb51",
+            "right": "21b1facc1b69505753312f0a364e8f274cc3865c4246844a5022a00a72c28beb"
+        },
+        "V130.2.25.13": {
+            "left": "68f046bcb4055270046ed6f946ef9d82b0e41ad6343ffc1e84e765d77c56ce9d",
+            "right": "8293b86addbeedb956891d06a9c6f05c2d8e976e2ab7f25a350bc4318584ee36"
+        }
+    },
+    "S23_cc pro": {
+        "V120.1.1.17": {
+            "left": "7c6124d39d5bf1821b85c7c945a2caafa95f69a6dbfc5ebc49f9b6699f79f810",
+            "right": "e67f625ac6b0b84e49d43b43c20308d5eb95860381d3d2837cf3beb4daaae467",
+            "filesystem": "0d7aa85759bcc289299bc8d1fb6f9e1b9d6dd331dd1cb055f508979c3ac75b6e"
+        },
+        "V120.1.1.20": {
+            "left": "4196cf0a945bd9c046de1788a72cd22b2bb87995b98c39822f5e3f9395f6222d",
+            "right": "d6feb490a6bc48b7069dc8cc9a9df22574be2a7a5ec020ce2c9311bdc63e9a55",
+            "filesystem": "6d40316c8329bb0b4f3a771744f2ccd9ab4054cf03c9e7b5d7c4d3a5d29dd8b6"
+        },
+        "V120.1.1.24": {
+            "left": "3b4a8ea5b7ac9fb117cf1c96fbaa331bc8c1a34d4bb7e9d3392a38db283c73a8",
+            "right": "b5165fc511b937eb554a3ae3dc6fe721fd511ad14ea81ccdcbeaf7df3c9ff0b8",
+            "filesystem": "6d40316c8329bb0b4f3a771744f2ccd9ab4054cf03c9e7b5d7c4d3a5d29dd8b6"
+        },
+        "V130.1.1.32": {
+            "left": "0736773390e0c87c7aaaead8434bb324e934b959e658187318326efdafe04245",
+            "right": "bbeb7158b942b88a22ac5000b160e894283f3980e33600c9f0d040d3f1d440f3",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.35": {
+            "left": "3600029d1a77d5a06e0dee6f09cb56344925e8621699b51e7370a99af517ab9c",
+            "right": "eb383c2fe112cd0995969a95e5126b005ee5635493a030fde3492a6f67f8385e",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.40": {
+            "left": "3c351da5fe07ad7229ea19fc047ef55417d6654d81137070e7270e21a94cf6a7",
+            "right": "50bbdbfd9a1c660d887c0aaaf987f9f7e6304ae2c978e52336689130c6bfd29f",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.144": {
+            "left": "632c9a13de327712eaf4cbf648b9585c2c22de48f406c334bd5c58cbcc1287ef",
+            "right": "7f70405adb1129cae37a2cd37b596b7467ba4fef863618b8f9ff1d4c46b35a7e",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.151": {
+            "left": "3b9986c9ae16ee0d42d01e958b1d56f9ae815462206fe5d51553dca38a9cdfce",
+            "right": "093cc1bcf3e99e325ec3d029af8dd62479b4849f27b4ecf0375cbef19d89af20",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.160": {
+            "left": "c7467a55afdf2dfdd0fc919975d14c89fd9cfe92d99de8385d7e0554e7e33ce1",
+            "right": "4b1b69d72f06e113afe23cf988d4bc3a3039f957b4902622ea03253105f421dd",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.1.169": {
+            "left": "e8519e8e70316b8c658377900f530fe1a872ce6666d151ac2c5578cd0016ce55",
+            "right": "42e173aabe29f0c71969a2eeb3f48f78648d955ba3d602cfe29cd5875a7f1733",
+            "filesystem": "dcec2216212cf73795c0e3de80df714da45a2df52c03ef5ea14bd55ca0cd5ca9"
+        },
+        "V130.1.1.175": {
+            "left": "c461216baa2452003667c95f84a05f354caf26207fe18c4217dc8397c48872f2",
+            "right": "e03317db1bce5b2f1770a36145c4254b58d62efa6bfe9e182efc13eee5173c6d",
+            "filesystem": "dcec2216212cf73795c0e3de80df714da45a2df52c03ef5ea14bd55ca0cd5ca9"
+        },
+        "V130.1.2.38": {
+            "left": "9d80e553a0db674ce87a1a01306bf2e0e4d8ef8bd6413c291bb257fa71ae10e9",
+            "right": "45bec21a2bd1f100be675e4cabb370b021ed56e49f71fa6d8a322ed901825d61",
+            "filesystem": "a5dcd0ce5a44946fcbe47625b991eb37e753de789e71139b2340a3f57e67d8e4"
+        },
+        "V130.1.23.200": {
+            "left": "85747f30e26fe13c835d19b347884bd0232a4ef44f13e966aebbdb6cc503f037",
+            "right": "f8cd9dc083841fe7fb67cb263a3620ed4d4bdfc62dcc85a51a0e9fb2fccad113",
+            "filesystem": "34f9be14aadd36820b0d78612e28deb81fea831c0befb473268202e195112deb"
+        }
+    },
+    "H25_cc ultra max": {
+        "V310.6.25.13": {
+            "left": "853aefb21415b784ad044456b263fd716e6ebc25d9aecabeb774dc9ab5dfb7f2",
+            "right": "10061f5d30294403e252d7dcfc14fdeac505d1c75f74eacd90414d7731f8b7f3"
+        }
+    },
+    "H23_cc pro max": {
+        "V152.6.23.50": {
+            "filesystem": "c31ce7d73191ba6ba56c25bf10dd91f7e919cdaf5a9f6f804939c81f0da9f03c",
+            "headset": "fa04d68ebfba67c22d99be9d0436101fed8c0ba7442dc121b565d21e8c682ebe"
+        }
+    },
+    "H20_cc pro max": {
+        "V152.6.20.125": {
+            "filesystem": "409d9a3784b091883ab4fdb2319cd9d3e6f98ea326c543bdb53f18f93c90c3ab",
+            "headset": "6b1bbbe3ac3e1b0f86637d065d079123d1ef76822bfde3b1a8195074ba458abe"
+        },
+        "V152.6.20.126": {
+            "filesystem": "409d9a3784b091883ab4fdb2319cd9d3e6f98ea326c543bdb53f18f93c90c3ab",
+            "headset": "b716a29240f406a95a39cca3ca070242f13eec8abc374956e7ff09fa9ddff7f6"
+        }
+    },
+    "F03_cc clip": {
+        "V331.1.3.8": {
+            "left": "8b4c62801697b06d2a4376d583b935942a214bde8dcb3d7191e0b3e6ad88249c",
+            "right": "8b4c62801697b06d2a4376d583b935942a214bde8dcb3d7191e0b3e6ad88249c"
+        }
+    },
+    "G01_Ailix Glasses": {
+        "V331.1.1.19": {
+            "left": "ff2d69f647391cfbbc944fd3157e02a89d94f135474de3a7e123af7f778c1ec6",
+            "right": "6a11a528dedb2c497f82a2b414bd53930318cb5b625f7b085df0d3bd24e97873"
+        }
+    },
+    "S235_Gbuds 2": {
+        "V31.6.235.26": {
+            "left": "68b30b923fa458d9353c7f07ff4acf380cc6bfcf49e69a467b470208e402e3c8",
+            "right": "025fa5cb77c4589731cf3fea3773c0dcb4d6964c6848e31d74ee758fe04a1dda"
+        }
+    },
+    "S230_Xugong Two": {
+        "V130.6.230.34": {
+            "left": "614aef1b1b7d6793881dc7119076ac0e9cb94b7158aa77cd6daca1fd7851e34d",
+            "right": "b433e6e42c394dd32b37c514f8dccb6795390bec148c7a1523b2d3f7718979fe"
+        }
+    },
+    "S52_GreenBuds": {
+        "V130.6.52.21": {
+            "left": "147133d9a2621252a5a9abf96cca9c7d40b275e4bf4fd6c0317aadc92c8dae70",
+            "right": "237c25b58c3510328d6b562b6b0609510acd5a44234d663fb811f143ef4c226f"
+        }
+    },
+    "S30_cc pro_AB1562F": {
+        "V130.2.1.43": {
+            "left": "167f46269156454315db5d8a98489c2aecfea6aa77752280bb79554450906265",
+            "right": "ea4258aed6c5c501ec0e6f184772c70136a1f0091836112faaede94c324212fb",
+            "filesystem": "18770db77b92c84b80a52a019c4818dafa4e3b921f907e5287e38dcb99ec292f"
+        },
+        "V130.3.1.39": {
+            "left": "9d139edac0ed354777fae591dcc9c0303e50494a8c430f3f60cb145942c92cca",
+            "right": "26e14d33b02fa3c8a8790c3268e302584e852d8a22aa61c6ecd8b0f0924bae70",
+            "filesystem": "0b5410178954d80a32abb74de72fdca3c27d1fb1e893de65e2fb1694c510a5d3"
+        }
+    }
+}

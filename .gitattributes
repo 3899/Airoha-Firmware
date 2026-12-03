@@ -1,2 +1,2 @@
-# Preserve raw FOTA metadata bytes so FOTA-cache/ can be served as an exact mirror.
-FOTA-cache/** -text
+# Preserve raw FOTA metadata bytes so data/fota-cache/ can be served as an exact mirror.
+data/fota-cache/** -text
